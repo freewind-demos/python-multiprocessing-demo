@@ -1,7 +1,12 @@
-# Python 多进程
+# Python multiprocessing
 
 ## 启动
 
 ```bash
-python multiprocessing_demo.py
+python python-multiprocessing-demo/*.py
 ```
+
+## 教程
+
+Python multiprocessing 示例。
+
